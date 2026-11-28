@@ -1,0 +1,36 @@
+1. dtau^2/dt^2 = Edot**2*kappa - f**2*kappa - v**2 + 1
+   rest frame (v=0, Edot=f.v=0): -f**2*kappa + 1
+2. generator on (t, p_x): [[0, -kappa], [-1, 0]]
+   kappa= 1 exp: [[cosh(theta), -sinh(theta)], [-sinh(theta), cosh(theta)]]
+   kappa= 0 exp: [[1, 0], [-theta, 1]]
+   kappa=-1 exp: [[cos(theta), sin(theta)], [-sin(theta), cos(theta)]]
+   kappa=k force f(theta) = dp/dt = -tanh(sqrt(k)*theta)/sqrt(k)
+   kappa=0 force f(theta) = dp/dt = -theta
+   kappa=-k force f(theta) = dp/dt = -tan(sqrt(k)*theta)/sqrt(k)
+   kappa= 1 addition law check: True
+   kappa=-1 addition law check: True
+3. invariant 2-forms on the 8-vector (antisym = possible Heisenberg brackets, sym = Born metrics)
+   kappa= 1 g0=-1 antisym dim=1 sym dim=1
+   kappa= 1 g0= 1 antisym dim=1 sym dim=1
+   kappa= 1 g0= 0 antisym dim=1 sym dim=1
+   kappa= 0 g0=-1 antisym dim=1 sym dim=1
+   kappa= 0 g0= 1 antisym dim=1 sym dim=1
+   kappa= 0 g0= 0 antisym dim=1 sym dim=1
+   kappa=-1 g0=-1 antisym dim=1 sym dim=1
+   kappa=-1 g0= 1 antisym dim=1 sym dim=1
+   kappa=-1 g0= 0 antisym dim=1 sym dim=1
+4. kappa>0: x^2 + s^2 p^2 - s hbar (2 a^dag a + 1) = 0
+   [a, a^dag] - 1 = 0
+   kappa<0: x^2 - s^2 p^2 - s (u w + w u) = 0
+   [u, w] = -I*hbar  (canonical pair up to sign: u w + w u is the dilation generator, spectrum all of R)
+5. b = c^4/4G = 3.03e+43 N, Planck force 1.21e+44 N, E_P = 1.96e+09 J
+   QCD string tension ~1 GeV/fm                  F = 1.6e+05 N, (F/b)^2 = 2.8e-77
+   LHC 14 TeV over its own time E^2/(hbar c)     F = 1.6e+14 N, (F/b)^2 = 2.8e-59
+   UHECR 3e20 eV, E^2/(hbar c)                   F = 7.3e+28 N, (F/b)^2 = 5.8e-30
+   1s electron in U91+ (eE)                      F = 0.064 N, (F/b)^2 = 4.5e-90
+   muon in the CERN g-2 ring (gamma m v^2/r)     F = 7.1e-11 N, (F/b)^2 = 5.5e-108
+   Caianiello force bound for electron    = 0.42 N, b/F_C = 7.1e+43
+   Caianiello force bound for proton      = 1.4e+06 N, b/F_C = 2.1e+37
+   Caianiello force bound for Planck mass = 2.4e+44 N, b/F_C = 0.13
+   proton hovering at a 10 Msun hole reaches F = b at r - rs ~ 2.1e-112 m (rs = 2.95e+04 m)
+   proper distance ell = 4.97e-54 m; 4 G m/c^2 = 4.97e-54 m (Rindler: F = m c^2/ell = c^4/4G  <=>  ell = 4 G m/c^2)

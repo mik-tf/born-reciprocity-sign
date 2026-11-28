@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The sign of Born's reciprocity constant and the Howe dual of the Lorentz group"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+version: "1.0"
+date-released: "2026-11-28"
+repository-code: "https://github.com/mik-tf/born-reciprocity-sign"
+license: CC-BY-4.0
+keywords:
+  - Born reciprocity
+  - quaplectic group
+  - Howe duality
+  - Cayley-Klein geometry
+  - metaplectic representation
