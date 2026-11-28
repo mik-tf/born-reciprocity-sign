@@ -240,7 +240,7 @@ The Casimirs used in Section 5.3 were checked against Conrady and Hnybida [CH11]
 
 # Code and data {#p10.code .unnumbered}
 
-All checks are in `code/` (sympy over $\mathbb Q$, `python3 -I`, one core): `core_checks.py` with its output `core_checks.out` (items 1, 1b, 3, 4, 5, 5b, 5c of Sections 2, 3, 5, 6 and Appendix A; about 40 seconds), and `max_force_check.py` with `max_force_check.out` (items 1 to 5 of Sections 3 and 4; about 2 seconds). `code/REPRODUCE.md` lists the commands. The scripts and outputs are archived at <https://github.com/mik-tf/born-reciprocity-sign>; the archived DOI is added at release.
+All checks are in `code/` (sympy over $\mathbb Q$, `python3 -I`, one core): `core_checks.py` with its output `core_checks.out` (items 1, 1b, 3, 4, 5, 5b, 5c of Sections 2, 3, 5, 6 and Appendix A; about 40 seconds), and `max_force_check.py` with `max_force_check.out` (items 1 to 5 of Sections 3 and 4; about 2 seconds). `code/REPRODUCE.md` lists the commands. The scripts and outputs are archived at <https://github.com/mik-tf/born-reciprocity-sign> and on Zenodo, <https://doi.org/10.5281/zenodo.24618048> (concept DOI, all versions).
 
 # Use of AI {#p10.ai .unnumbered}
 
