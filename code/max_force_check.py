@@ -1,4 +1,4 @@
-# R7.3b: what the sign of kappa changes. Light sympy, reuses the two-knob algebra of two_knob_check.py.
+# What the sign of kappa changes. Light sympy, using the two-knob algebra of the embedding below.
 # Units: c = 1, momentum measured so that kappa = 1/b^2 has units 1/force^2.
 import sympy as sp
 
@@ -13,7 +13,7 @@ print('1. dtau^2/dt^2 =', sp.expand(-reh))
 print('   rest frame (v=0, Edot=f.v=0):', sp.expand(-reh.subs({v: 0, Edot: 0})))
 
 # 2. The reciprocal 'force boost': generator eps*B with B g-selfadjoint mixing t and p_x.
-#    On (x, p) the embedding is x -> -kappa B p, p -> B x (two_knob_check.emb). Restrict to the plane (t, p_x).
+#    On (x, p) the embedding is x -> -kappa B p, p -> B x. Restrict to the plane (t, p_x).
 def E(i, j):
     M = sp.zeros(4); M[i, j] = 1; return M
 B = E(0, 1) - E(1, 0)          # g B symmetric for g0 = -1

@@ -1,17 +1,16 @@
-# LaTeX build debris
+# Public tree of a paper release. The release tool writes this file; edit the template, not the copy.
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+*.swp
+*~
+.lake/
+build/
 *.aux
 *.log
-*.out.tex
+*.out
 *.toc
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.bbl
-*.blg
-*.nav
-*.snm
-*.vrb
-*.tex
-# local outputs of the reproduction commands
-out/
-__pycache__/

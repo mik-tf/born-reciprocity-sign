@@ -1,4 +1,4 @@
-# Born-constant note, mathematical core: exact sympy checks for core.md (items 1, 3, 4, 5).
+# Born-constant note, mathematical core: exact sympy checks of the paper's core statements.
 # Light: pure sympy over Q, n <= 4, runs in well under a minute. No files written.
 import sympy as sp, itertools
 k = sp.symbols('kappa', real=True)
@@ -180,7 +180,7 @@ for a in (4, 2, 1):
         if op_zero(lambda f: CL(f) - a*Csl(f) - b*f):
             print('  operator identity: L^2 - M^2 := -sum J_ij^2 + sum K_i^2 = %d * C_sl2 + (%d), C_sl2 = K0^2 - K0 - K+K-' % (a, b))
 print('  pseudo-Casimir J.K vanishes identically:', op_zero(PL))
-# lowest-weight vectors (r7-3h ansatz) truncated: check K-psi = 0 to order, K0 eigenvalue, SO(3) type
+# lowest-weight vectors (the series of Lemma 8) truncated: check K-psi = 0 to order, K0 eigenvalue, SO(3) type
 r2 = sum(v**2 for v in zs)
 def psi(h, d, e, M=6):
     s = sum((z0**2*r2)**mm / sp.Mul(*[2*kk*(2*kk + 2*d + 1) for kk in range(1, mm+1)]) for mm in range(M))
