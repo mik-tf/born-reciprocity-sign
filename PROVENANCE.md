@@ -20,6 +20,8 @@ The timeline from the ask to the result, each step with its date and commit in t
 | 2026-11-27 | Independent referee review, round 1 (verdict MINOR, 14 required fixes); the fixes and cuts applied. | 88cf183, 9756730 |
 | 2026-11-27 | Independent referee review, round 2 (verdict MINOR, 13 fixes resolved, 1 partial on length, 4 small wording fixes); the fixes and cuts applied. | 413b0a6, ffe2349 |
 | 2026-11-27 | Release files, page-look fixes and the introductory text synced to the paper. | 33a4a0c |
+| 2026-12-02 | Version 1.1 remark on the hyperbolic tier (kappa < 0) on L^2(R^n) drafted and referee-converged (two independent rounds, prior art checked against source text). | 39a2a0a |
+| 2026-12-08 | Version 1.1 remark folded into paper.md, release metadata bumped to 1.1, PDF rebuilt and release-checked ahead of author publish go. | 9d14290 |
 
 The mathematics was computed with exact symbolic algebra (the scripts in `code/` with their archived outputs). The research notes behind this timeline are kept in the private working repository and are not part of this archive.
 
