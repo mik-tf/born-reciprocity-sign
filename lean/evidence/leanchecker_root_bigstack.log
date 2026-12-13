@@ -1,0 +1,8 @@
+Root module re-check with a larger stack (the default stack segfaults, RC=139, in leanchecker.log).
+LEANCHECKER_ROOT_START 2026-12-12T23:31:53Z
+lean Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+stack: ulimit -s unlimited
+command: lake env leanchecker BornLean
+wall 4.13 s, max rss 2122088 kB
+LEANCHECKER_ROOT_RC=0
+LEANCHECKER_ROOT_END 2026-12-12T23:31:57Z

@@ -1,0 +1,28 @@
+LEANCHECKER_START 2026-12-12T21:06:33Z
+LEANCHECKER_COMMAND lake env leanchecker BornLean
+Command exited with non-zero status 139
+  wall 2.58 s, max rss 752260 kB
+LEANCHECKER_MODULE BornLean RC=139
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Axioms
+  wall 1.92 s, max rss 448408 kB
+LEANCHECKER_MODULE BornLean.Axioms RC=0
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Basic
+  wall 2.01 s, max rss 448736 kB
+LEANCHECKER_MODULE BornLean.Basic RC=0
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Centralizer
+  wall 2.94 s, max rss 451264 kB
+LEANCHECKER_MODULE BornLean.Centralizer RC=0
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Elliptic
+  wall 2.37 s, max rss 451756 kB
+LEANCHECKER_MODULE BornLean.Elliptic RC=0
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Hyperbolic
+  wall 1.99 s, max rss 452644 kB
+LEANCHECKER_MODULE BornLean.Hyperbolic RC=0
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Parabolic
+  wall 2.08 s, max rss 450156 kB
+LEANCHECKER_MODULE BornLean.Parabolic RC=0
+LEANCHECKER_COMMAND lake env leanchecker BornLean.Trace
+  wall 1.78 s, max rss 450260 kB
+LEANCHECKER_MODULE BornLean.Trace RC=0
+LEANCHECKER_RC=139
+LEANCHECKER_END 2026-12-12T21:06:51Z

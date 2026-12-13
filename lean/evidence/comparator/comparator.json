@@ -1,0 +1,40 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Born.insp_rec_iff",
+    "Born.centralizer_iff",
+    "Born.rec_mul",
+    "Born.rec_br",
+    "Born.rec_br_mem",
+    "Born.Phi_mul",
+    "Born.Phi_br",
+    "Born.Phi_inj",
+    "Born.Phi_surj",
+    "Born.par_br",
+    "Born.par_proj_br",
+    "Born.par_proj_mem",
+    "Born.par_proj_surj",
+    "Born.par_kernel_abelian",
+    "Born.par_kernel_ideal",
+    "Born.ug_iff",
+    "Born.Psi_mul",
+    "Born.Psi_br",
+    "Born.Psi_mem_u",
+    "Born.Psi_inj",
+    "Born.Psi_surj",
+    "Born.tb_rec_mul",
+    "Born.tb_radical_par"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+AXIOMS_COMMAND lake env lean BornLean/Axioms.lean
+AXIOMS_START 2026-12-12T21:06:32Z
+'Born.insp_rec_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.centralizer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.rec_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.rec_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.rec_br_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Phi_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Phi_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Phi_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Phi_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.par_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.par_proj_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.par_proj_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.par_proj_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.par_kernel_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.par_kernel_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.ug_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Psi_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Psi_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Psi_mem_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.Psi_inj' does not depend on any axioms
+'Born.Psi_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.tb_rec_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Born.tb_radical_par' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "nice -n 19 lake env lean BornLean/Axioms.lean"
+	User time (seconds): 0.32
+	System time (seconds): 0.15
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 470136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 15552
+	Voluntary context switches: 163
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+AXIOMS_RC=0
+AXIOMS_END 2026-12-12T21:06:33Z
