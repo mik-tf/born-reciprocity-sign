@@ -2,7 +2,7 @@
 title: "The sign of Born's reciprocity constant and the Howe dual of the Lorentz group"
 description: "Born's reciprocity needs a scale with units of force, and every treatment we found takes its inverse square positive. We prove that the algebra of reciprocity symmetries is the set of elements commuting with one element whose determinant is that constant, so its type is set by the sign: positive, zero or negative give three different algebras."
 author: "Michaël Perreault"
-date: "2026-12-13"
+date: "2026-12-20"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -12,15 +12,15 @@ date_footer: "YYYY-MM-DD"
 header_title: "The sign of Born's reciprocity constant"
 ---
 
-*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658.*
+Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-**Abstract.** Born's reciprocity needs a scale $b$ with units of force. Every treatment we found takes $\kappa=1/b^2>0$. We ask whether the sign matters. We read Born's unit as the element $1\otimes m_\kappa$, with $\det m_\kappa=\kappa$, of the $\mathfrak{sl}(2,\mathbb R)$ in the Howe dual pair $(O(g),SL(2,\mathbb R))$. Its Hamiltonian is Born's operator $g(x,x)+\kappa\,g(p,p)$. We prove that the $n^2$-dimensional reciprocity algebra (16 for $n=4$) is exactly the centraliser of this element, for every nondegenerate $g$. So its type is the adjoint-orbit type of $m_\kappa$: $\mathfrak u(n_+,n_-)$ for $\kappa>0$, the contraction $\mathfrak{so}(n_+,n_-)\ltimes\mathrm{Sym}$ for $\kappa=0$, and $\mathfrak{gl}(n,\mathbb R)$ for $\kappa<0$. Born's operator is a conformal time generator of de Alfaro, Fubini and Furlan, with discriminant $-16\kappa$, so the three signs are their three classes. On Lorentz-covariant lowest-weight sectors, which we assume and do not derive, their spectra carry over: discrete and bounded below for $\kappa>0$, $[0,\infty)$ for $\kappa=0$, the whole real line for $\kappa<0$, the last two absolutely continuous. We also prove two smaller results. There is no position-position cocycle term except at $n=2$, $\kappa=0$. At $\hbar=0$ the spectrum condition selects $\kappa=0$, for representations that are not trivial on the phase-space translations and for spacetime translations not taken along an eigenline of $m_\kappa$ at $\kappa<0$. We also check, in the explicit $n=4$ Fock model, the known decomposition of the lowest-weight sectors; there is no Lorentz-scalar ground state there, a case of the standard fact that no nonzero vector is fixed by a boost. The tools are classical, and so are the table of algebras and the spectra. For $\kappa\neq0$ the two types are Berger's symmetric pairs, and for $\kappa>0$ the algebra is Low's $\mathfrak u(1,3)$ at $n=4$. A Born-type element of this $\mathfrak{sl}(2,\mathbb R)$ already appears in two-time physics. The link of the complex, dual and split-complex numbers to $\mathfrak{sl}(2,\mathbb R)$ is in Kisil's work. In our searches of arXiv and INSPIRE (to 2026-11-28, with query counts and start dates in Scope and prior art) we found nothing that does what follows, and what we offer as new is narrower. Born's constant is the determinant $\kappa=\det m_\kappa$ of the dual element whose Hamiltonian is Born's operator. It is also the norm of Born's unit in those number systems. The sign of this determinant sorts the reciprocity algebra. This is an elementary lemma, claimed as a placement and not as a classification. The cocycle and $\hbar=0$ results are also offered as new, on the same basis. The effect on clocks is about $10^{-30}$ at best. Version 1.2 adds a machine-checked Lean 4 development of the algebraic core of Theorem 1 (the centraliser and the three algebra types, over an abstract ring with transpose); see the Version history.
+**Abstract.** Born's reciprocity requires a force scale $b$, and standard treatments take $\kappa=1/b^2>0$. This placement note asks whether the sign of $\kappa$ matters. Reading Born's unit as $1\otimes m_\kappa$ ($\det m_\kappa=\kappa$) in the Howe-dual $\mathfrak{sl}(2,\mathbb R)$ of $(O(g),SL(2,\mathbb R))$, with Hamiltonian $g(x,x)+\kappa\,g(p,p)$, Theorem 1 proves by block-matrix linear algebra that the $n^2$-dimensional reciprocity algebra is the centraliser $Z_{\mathfrak{sp}(\omega)}(J_\kappa)$ for every nondegenerate $g$, so its isomorphism type is fixed by $\mathrm{sign}(\kappa)$: $\mathfrak u(n_+,n_-)$ for $\kappa>0$, the contraction $\mathfrak{so}(n_+,n_-)\ltimes\mathrm{Sym}$ for $\kappa=0$, and $\mathfrak{gl}(n,\mathbb R)$ for $\kappa<0$. The underlying ingredients are classical: Berger's symmetric pairs ($\kappa\neq 0$), Low's $\mathfrak u(1,3)$ at $n=4$, the de Alfaro-Fubini-Furlan discriminant $-16\kappa$, Kisil's hypercomplex dictionary, and the three spectral tiers on assumed lowest-weight sectors (discrete and bounded below for $\kappa>0$, $[0,\infty)$ for $\kappa=0$, and $\mathbb R$ for $\kappa<0$). The new contributions are the sign-free reading of $\kappa=1/b^2$, Theorem 2 (no position-position cocycle except at $n=2$, $\kappa=0$), Proposition 7 (at $\hbar=0$ the spectrum condition selects $\kappa=0$ for representations nontrivial on phase-space translations and spacetime translations not along an eigenline of $m_\kappa$ at $\kappa<0$), and a Section 5 remark giving the hyperbolic tier ($\kappa<0$) on all of $L^2(\mathbb R^n)$ with exact constant $-2\sqrt{|\kappa|}$, essential self-adjointness on $\mathcal S(\mathbb R^n)$, multiplicity $\dim L^2(S^{n-1})$, and unitary equivalence across $\kappa<0$ and nondegenerate $g$. Irreducibility of the $n=4$ Fock ground spaces under $SO^0(1,3)$ is not shown, the physical effect on clocks is at most $\sim 10^{-30}$, and the Lean 4 development in `lean/` certifies the centraliser algebra of Theorem 1 over an abstract ring with transpose.
 
 **Keywords.** Born reciprocity; quaplectic group; Howe duality; two-time physics; Cayley-Klein geometry; metaplectic representation; semibounded representations.
 
 **MSC 2020.** 81R05, 22E70, 17B05, 81S05.
 
-*Version 1.2, 2026-12-13. DOI: https://doi.org/10.5281/zenodo.24618048 (concept DOI).*
+*Version 1.3, 2026-12-20. DOI: https://doi.org/10.5281/zenodo.24618048. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -38,7 +38,7 @@ In 1938 Born proposed that the laws of quantum theory be symmetric under the exc
 
 **Status labels.** Theorem headers carry **proved here** (a complete proof is in this paper), **computed** (an exact sympy check in `code/core_checks.py` or `code/max_force_check.py`, output in the matching `.out` file, deciding the statement only for the sizes listed), **quoted** (a classical result cited with its passage; an asterisk in the References marks a source not read in full) or **assumed**. A computation is never used as a proof of a general statement, and one-line identities carry no label.
 
-**Results.** Section 2: the central lemma, the table of nondegenerate corners (at $n=4$, with $g=\mathrm{diag}(g_0,1,1,1)$, the corners are the nine pairs $(\kappa,g_0)$ with $\kappa,g_0\in\{1,0,-1\}$, nondegenerate when $g_0\neq0$), the FLM dictionary and Low's remark on $GL(n)$. Section 3: the Heisenberg extension and the position-position no-go. Section 4: kinematics. Section 5: positivity on lowest-weight sectors, with an explicit sector at $n=4$. Section 6: what the spectrum condition cannot see, and what is assumed. Appendix A: the degenerate corners $g_0=0$. Appendix B: FLM sign conventions and the Conrady-Hnybida check. Appendix C: a proof step of Theorem 4. Section 5 also gives, in a Remark, the hyperbolic tier on all of $L^2(\mathbb R^n)$ with its constant $-2\sqrt{|\kappa|}$. An unnumbered section after Appendix C describes a Lean 4 check of the algebra of Theorem 1.
+**Main statements.** For nondegenerate $g$, Theorem 1 identifies the reciprocity algebra as the centraliser of $1\otimes m_\kappa$ and sorts the six nondegenerate corners $(\kappa,g_0)$ with $g=\mathrm{diag}(g_0,1,1,1)$ ($g_0\neq 0$) by $\mathrm{sign}(\kappa)$, matching the Freidel-Leigh-Minic triple and Low's $GL(n)$ remark; the degenerate corners $g_0=0$ are treated in Proposition A.1. Theorem 2 establishes the position-position cocycle no-go outside $(n,\kappa)=(2,0)$, Theorem 4 and Proposition 5 transfer the three spectral tiers onto assumed lowest-weight sectors (with a companion remark giving the $\kappa<0$ hyperbolic tier on all of $L^2(\mathbb R^n)$ with exact constant $-2\sqrt{|\kappa|}$ and multiplicity $\dim L^2(S^{n-1})$), and Proposition 7 shows that the $\hbar=0$ spectrum condition selects $\kappa=0$ under the stated exclusions. A standalone Lean 4 development verifies the algebraic core of Theorem 1.
 
 # Born's unit as a Howe-dual element {#sec.unit}
 
@@ -111,6 +111,8 @@ So the table of nondegenerate corners is the adjoint-orbit type of $m_\kappa$ ti
 ## The Freidel-Leigh-Minic triple {#sec.flm}
 
 Born geometry [FLM13, note 23 and the closing paragraph; FLM15, Section 2.1, equations (24) to (26) and (42), (43); the passages were read in full] carries $H=\omega I$, $\eta=\omega K$, $J=\eta^{-1}H$ with $I^2=-1$, $J^2=K^2=1$, pairwise anticommuting. We matched it term by term with our $m$ (computed in sympy for $n=1$, $g=1$, which is the general case because every structure is $g\otimes(2\times2$ matrix); FLM's flat forms (24) are $\eta=\begin{pmatrix}0&1\\1&0\end{pmatrix}$, $\omega=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, $H=1$, the Gram matrices above with $g=1$):
+
+: Correspondence between the Freidel-Leigh-Minic triple $(I, J, K)$ and elements $1\otimes m$ in the Howe-dual $\mathfrak{sl}(2,\mathbb R)$.
 
 | FLM | definition | $m$ in $1\otimes m$ | type | in our notation |
 |-------|--------|-----------|-----|---------|
@@ -309,6 +311,8 @@ label: PROVED
 
 **Computed** (`code/core_checks.py`, items 5, 5b, 5c): $K_0\psi=\lambda\psi$ exactly and $K_-\psi=0$ up to the truncation edge, with the $SO(3)$ Casimir $d(d+1)$, for the cases in the table and for $e\ge2$; the Fock norms of the terms agree with the closed form for $m\le3$; the Raabe limit is $2\lambda$ in each case tried; and at $\lambda=1/2$ the exact terms sum to infinity.
 
+: Lowest-weight sectors in the explicit $n=4$ Fock model ($\lambda=1, 3/2, 1/2$), showing $SO(3)$ types, Lorentz Casimirs, ground-space content, and the spectrum of $H_\kappa$.
+
 | $\lambda$ | lowest vectors $(d,e)$ | $SO(3)$ types | $(L^2\!-\!M^2,\,L\!\cdot\!M)$ | Lorentz content of the ground space | spectrum of $H_\kappa$ on the sector |
 |--|-------|----|---------|-----------|---------|
 | 1 | $e=d-1$, $d\ge1$ | $j\ge1$ | $(0,0)$ | $\pi(k_0=1,\rho=0)$ if irreducible | $4\sqrt\kappa\,(1+m)$ |
@@ -372,6 +376,10 @@ So at $\hbar=0$ the spectrum condition selects $\kappa=0$ and treats $\kappa>0$ 
 ## What is assumed and what is not claimed {#sec.disc}
 
 *Assumed:* the superselection to lowest-weight sectors. *Not shown:* irreducibility of the $n=4$ ground spaces under $SO^0(1,3)$; the identification of each ground space with a single $\pi(k_0,0)$ depends on it (Section 5.3). *Computed only:* the dimension counts for $n\le4$, the $n=2$ and $n=3$ cocycle spaces, the Casimir identity. *Not claimed:* that Theorem 1 classifies centralisers (it places Born's unit and sorts by one determinant; for $\kappa\neq0$ the types are Berger's pairs); that quantum theory selects $\kappa>0$; any observable consequence at current precision; that Born's $b$ equals the general-relativity maximum force; a new theorem on Lorentz-invariant ground states (the general statement is the standard remark of Section 5.3; in the explicit $n=4$ model none exists, Lemma 8(d)).
+
+# Concluding remarks {#sec.concluding}
+
+This short note is a placement rather than a classification: Theorem 1 is block-matrix linear algebra, the $\kappa\neq 0$ algebra types are Berger's symmetric pairs, the determinant criterion is the de Alfaro-Fubini-Furlan discriminant together with Kisil's hypercomplex dictionary, and the lowest-weight spectra are classical. The new contributions are the sign-free reading of $\kappa=1/b^2$, the commutant no-go of Theorem 2, the $\hbar=0$ orbit argument of Proposition 7, and the explicit $\kappa<0$ hyperbolic-tier remark on all of $L^2(\mathbb R^n)$ with constant $-2\sqrt{|\kappa|}$, essential self-adjointness on $\mathcal S(\mathbb R^n)$, multiplicity $\dim L^2(S^{n-1})$, and unitary equivalence across $\kappa<0$ and nondegenerate $g$. Irreducibility of the $n=4$ Fock ground spaces under $SO^0(1,3)$ remains unproved, and the physical effect on clocks is negligible (at most $\sim 10^{-30}$). Finally, `lean/` certifies the block-matrix centraliser computation of Theorem 1 over an abstract ring with transpose, while the representation theory, the metaplectic construction, and the $\hbar=0$ results rest on the written proof.
 
 # Appendix A. The degenerate corners {#sec.app .unnumbered}
 
@@ -440,69 +448,69 @@ Claude (Anthropic) and Gemini (Google) were used in November and December 2026, 
 
 An asterisk marks a source not read in full; statements about it rest on abstracts or the passages named. Records were checked on the arXiv abstract page unless noted.
 
-[AP26] A. Alcala and M. S. Plyushchay, *The free particle-oscillator-inverted oscillator triangle: conformal bridges, metaplectic rotations and $\mathfrak{osp}(1|2)$ structure*, J. High Energy Phys. 11 (2026) 202, [doi:10.1007/JHEP11(2026)202](https://doi.org/10.1007/JHEP11%282026%29202), [arXiv:2605.09947](https://arxiv.org/abs/2605.09947) (arXiv v2 read in full; journal version: full text not consulted).
+[AP26] A. Alcala and M. S. Plyushchay, *The free particle-oscillator-inverted oscillator triangle: conformal bridges, metaplectic rotations and $\mathfrak{osp}(1|2)$ structure*, J. High Energy Phys. 11 (2026) 202, https://doi.org/10.1007/JHEP11(2026)202, [arXiv:2605.09947](https://arxiv.org/abs/2605.09947) (arXiv v2 read in full; journal version: full text not consulted).
 
-[Arz20] M. Arzano, *Conformal quantum mechanics of causal diamonds*, J. High Energy Phys. 05 (2020) 072, [doi:10.1007/JHEP05(2020)072](https://doi.org/10.1007/JHEP05%282020%29072), [arXiv:2002.01836](https://arxiv.org/abs/2002.01836) (Section 2 read).*
+[Arz20] M. Arzano, *Conformal quantum mechanics of causal diamonds*, J. High Energy Phys. 05 (2020) 072, https://doi.org/10.1007/JHEP05(2020)072, [arXiv:2002.01836](https://arxiv.org/abs/2002.01836) (Section 2 read).*
 
-[Bar01] I. Bars, *Survey of two-time physics*, Class. Quantum Grav. 18 (2001) 3113-3130, [doi:10.1088/0264-9381/18/16/303](https://doi.org/10.1088/0264-9381/18/16/303), [arXiv:hep-th/0008164](https://arxiv.org/abs/hep-th/0008164) (Sections 1 to 4 read).*
+[Bar01] I. Bars, *Survey of two-time physics*, Class. Quantum Grav. 18 (2001) 3113-3130, https://doi.org/10.1088/0264-9381/18/16/303, [arXiv:hep-th/0008164](https://arxiv.org/abs/hep-th/0008164) (Sections 1 to 4 read).*
 
-[Bar10] I. Bars, *Gauge symmetry in phase space, consequences for physics and spacetime*, Int. J. Mod. Phys. A 25 (2010) 5235-5252, [doi:10.1142/S0217751X10051128](https://doi.org/10.1142/S0217751X10051128), [arXiv:1004.0688](https://arxiv.org/abs/1004.0688) (Section II read).*
+[Bar10] I. Bars, *Gauge symmetry in phase space, consequences for physics and spacetime*, Int. J. Mod. Phys. A 25 (2010) 5235-5252, https://doi.org/10.1142/S0217751X10051128, [arXiv:1004.0688](https://arxiv.org/abs/1004.0688) (Section II read).*
 
 
-[Bar47] V. Bargmann, *Irreducible unitary representations of the Lorentz group*, Ann. of Math. 48 (1947) 568-640, [doi:10.2307/1969129](https://doi.org/10.2307/1969129) (full text not consulted).*
+[Bar47] V. Bargmann, *Irreducible unitary representations of the Lorentz group*, Ann. of Math. 48 (1947) 568-640, https://doi.org/10.2307/1969129 (full text not consulted).*
 
-[Bar98b] I. Bars, *Conformal symmetry and duality between free particle, H-atom and harmonic oscillator*, Phys. Rev. D 58 (1998) 066006, [doi:10.1103/PhysRevD.58.066006](https://doi.org/10.1103/PhysRevD.58.066006), [arXiv:hep-th/9804028](https://arxiv.org/abs/hep-th/9804028) (full text read).
+[Bar98b] I. Bars, *Conformal symmetry and duality between free particle, H-atom and harmonic oscillator*, Phys. Rev. D 58 (1998) 066006, https://doi.org/10.1103/PhysRevD.58.066006, [arXiv:hep-th/9804028](https://arxiv.org/abs/hep-th/9804028) (full text read).
 
-[BDA98] I. Bars, C. Deliduman and O. Andreev, *Gauged duality, conformal symmetry, and spacetime with two times*, Phys. Rev. D 58 (1998) 066004, [doi:10.1103/PhysRevD.58.066004](https://doi.org/10.1103/PhysRevD.58.066004), [arXiv:hep-th/9803188](https://arxiv.org/abs/hep-th/9803188) (Sections 1 to 3, 4.1 and 5 read; the rest of Section 4.2 skimmed).*
+[BDA98] I. Bars, C. Deliduman and O. Andreev, *Gauged duality, conformal symmetry, and spacetime with two times*, Phys. Rev. D 58 (1998) 066004, https://doi.org/10.1103/PhysRevD.58.066004, [arXiv:hep-th/9803188](https://arxiv.org/abs/hep-th/9803188) (Sections 1 to 3, 4.1 and 5 read; the rest of Section 4.2 skimmed).*
 
 [Bea26] M. Beau, *Split-quaternionic structure and canonical quantization of the Bateman dual oscillator*, preprint (2026), [arXiv:2607.16516](https://arxiv.org/abs/2607.16516) (full text read; no journal reference confirmed; an MDPI version may exist, not reached).
 
-[Ber57] M. Berger, *Les espaces symétriques noncompacts*, Ann. Sci. École Norm. Sup. (3) 74 (1957) 85-177, [doi:10.24033/asens.1054](https://doi.org/10.24033/asens.1054), [numdam ASENS_1957_3_74_2_85_0](https://www.numdam.org/item/ASENS_1957_3_74_2_85_0/) (n° 29 and Tableau II, p. 169, read).*
+[Ber57] M. Berger, *Les espaces symétriques noncompacts*, Ann. Sci. École Norm. Sup. (3) 74 (1957) 85-177, https://doi.org/10.24033/asens.1054, [numdam ASENS_1957_3_74_2_85_0](https://www.numdam.org/item/ASENS_1957_3_74_2_85_0/) (n° 29 and Tableau II, p. 169, read).*
 
 
-[BJ04] M. Blasone and P. Jizba, *Bateman's dual system revisited: quantization, geometric phase and relation with the ground-state energy of the linear harmonic oscillator*, Ann. Physics 312 (2004) 354-397, [doi:10.1016/j.aop.2004.01.008](https://doi.org/10.1016/j.aop.2004.01.008), [arXiv:quant-ph/0102128](https://arxiv.org/abs/quant-ph/0102128) (arXiv version, equations (38) to (48) read; journal version: full text not consulted).*
+[BJ04] M. Blasone and P. Jizba, *Bateman's dual system revisited: quantization, geometric phase and relation with the ground-state energy of the linear harmonic oscillator*, Ann. Physics 312 (2004) 354-397, https://doi.org/10.1016/j.aop.2004.01.008, [arXiv:quant-ph/0102128](https://arxiv.org/abs/quant-ph/0102128) (arXiv version, equations (38) to (48) read; journal version: full text not consulted).*
 
-[BJMM20] T. Basile, E. Joung, K. Mkrtchyan and M. Mojaza, *Dual pair correspondence in physics: oscillator realizations and representations*, JHEP 09 (2020) 020, [doi:10.1007/JHEP09(2020)020](https://doi.org/10.1007/JHEP09%282020%29020), [arXiv:2006.07102](https://arxiv.org/abs/2006.07102) (Section 2.3 and Appendix C read; the other sections grepped).*
+[BJMM20] T. Basile, E. Joung, K. Mkrtchyan and M. Mojaza, *Dual pair correspondence in physics: oscillator realizations and representations*, JHEP 09 (2020) 020, https://doi.org/10.1007/JHEP09(2020)020, [arXiv:2006.07102](https://arxiv.org/abs/2006.07102) (Section 2.3 and Appendix C read; the other sections grepped).*
 
-[Bor38] M. Born, *A suggestion for unifying quantum theory and relativity*, Proc. R. Soc. Lond. A 165 (1938) 291-303, [doi:10.1098/rspa.1938.0060](https://doi.org/10.1098/rspa.1938.0060) (full text not consulted).*
+[Bor38] M. Born, *A suggestion for unifying quantum theory and relativity*, Proc. R. Soc. Lond. A 165 (1938) 291-303, https://doi.org/10.1098/rspa.1938.0060 (full text not consulted).*
 
-[Bor49] M. Born, *Reciprocity theory of elementary particles*, Rev. Mod. Phys. 21 (1949) 463-473, [doi:10.1103/RevModPhys.21.463](https://doi.org/10.1103/RevModPhys.21.463) (full text not consulted).*
+[Bor49] M. Born, *Reciprocity theory of elementary particles*, Rev. Mod. Phys. 21 (1949) 463-473, https://doi.org/10.1103/RevModPhys.21.463 (full text not consulted).*
 
-[CDKKTV98] P. Claus, M. Derix, R. Kallosh, J. Kumar, P. K. Townsend and A. Van Proeyen, *Black holes and superconformal mechanics*, Phys. Rev. Lett. 81 (1998) 4553-4556, [doi:10.1103/PhysRevLett.81.4553](https://doi.org/10.1103/PhysRevLett.81.4553), [arXiv:hep-th/9804177](https://arxiv.org/abs/hep-th/9804177) (introduction and conclusion read).*
+[CDKKTV98] P. Claus, M. Derix, R. Kallosh, J. Kumar, P. K. Townsend and A. Van Proeyen, *Black holes and superconformal mechanics*, Phys. Rev. Lett. 81 (1998) 4553-4556, https://doi.org/10.1103/PhysRevLett.81.4553, [arXiv:hep-th/9804177](https://arxiv.org/abs/hep-th/9804177) (introduction and conclusion read).*
 
-[CH11] F. Conrady and J. Hnybida, *Unitary irreducible representations of SL(2,C) in discrete and continuous SU(1,1) bases*, J. Math. Phys. 52 (2011) 012501, [doi:10.1063/1.3533393](https://doi.org/10.1063/1.3533393), [arXiv:1007.0937](https://arxiv.org/abs/1007.0937) (Section II read).*
+[CH11] F. Conrady and J. Hnybida, *Unitary irreducible representations of SL(2,C) in discrete and continuous SU(1,1) bases*, J. Math. Phys. 52 (2011) 012501, https://doi.org/10.1063/1.3533393, [arXiv:1007.0937](https://arxiv.org/abs/1007.0937) (Section II read).*
 
-[CJPS11] C. Chamon, R. Jackiw, S.-Y. Pi and L. Santos, *Conformal quantum mechanics as the CFT$_1$ dual to AdS$_2$*, Phys. Lett. B 701 (2011) 503-507, [doi:10.1016/j.physletb.2011.06.023](https://doi.org/10.1016/j.physletb.2011.06.023), [arXiv:1106.0726](https://arxiv.org/abs/1106.0726) (Sections I and II read).*
+[CJPS11] C. Chamon, R. Jackiw, So-Young Pi and L. Santos, *Conformal quantum mechanics as the CFT$_1$ dual to AdS$_2$*, Phys. Lett. B 701 (2011) 503-507, https://doi.org/10.1016/j.physletb.2011.06.023, [arXiv:1106.0726](https://arxiv.org/abs/1106.0726) (Sections I and II read).*
 
-[CRV92] E. Celeghini, M. Rasetti and G. Vitiello, *Quantum dissipation*, Ann. Physics 215 (1992) 156-170, [doi:10.1016/0003-4916(92)90302-3](https://doi.org/10.1016/0003-4916%2892%2990302-3) (full text not consulted; content known only through [BJ04], [Bea26]).*
+[CRV92] E. Celeghini, M. Rasetti and G. Vitiello, *Quantum dissipation*, Ann. Physics 215 (1992) 156-170, https://doi.org/10.1016/0003-4916(92)90302-3 (full text not consulted; content known only through [BJ04], [Bea26]).*
 
-[DFF76] V. de Alfaro, S. Fubini and G. Furlan, *Conformal invariance in quantum mechanics*, Nuovo Cimento A 34 (1976) 569-612, [doi:10.1007/BF02785666](https://doi.org/10.1007/BF02785666) (Sections 2 and 3 and the closing summary read in the CERN preprint TH.2115; journal version: full text not consulted).*
+[DFF76] V. de Alfaro, S. Fubini and G. Furlan, *Conformal invariance in quantum mechanics*, Nuovo Cimento A 34 (1976) 569-612, https://doi.org/10.1007/BF02785666 (Sections 2 and 3 and the closing summary read in the CERN preprint TH.2115; journal version: full text not consulted).*
 
-[FLM13] L. Freidel, R. G. Leigh and D. Minic, *Born reciprocity in string theory and the nature of spacetime*, Phys. Lett. B 730 (2014) 302-306, [doi:10.1016/j.physletb.2014.01.067](https://doi.org/10.1016/j.physletb.2014.01.067), [arXiv:1307.7080](https://arxiv.org/abs/1307.7080) (note 23 and the closing paragraph read).*
+[FLM13] L. Freidel, R. G. Leigh and D. Minic, *Born reciprocity in string theory and the nature of spacetime*, Phys. Lett. B 730 (2014) 302-306, https://doi.org/10.1016/j.physletb.2014.01.067, [arXiv:1307.7080](https://arxiv.org/abs/1307.7080) (note 23 and the closing paragraph read).*
 
-[FLM14] L. Freidel, R. G. Leigh and D. Minic, *Quantum gravity, dynamical phase space and string theory*, Int. J. Mod. Phys. D 23 (2014) 1442006, [doi:10.1142/S0218271814420061](https://doi.org/10.1142/S0218271814420061), [arXiv:1405.3949](https://arxiv.org/abs/1405.3949) (Section 1.3 read).*
+[FLM14] L. Freidel, R. G. Leigh and D. Minic, *Quantum gravity, dynamical phase space and string theory*, Int. J. Mod. Phys. D 23 (2014) 1442006, https://doi.org/10.1142/S0218271814420061, [arXiv:1405.3949](https://arxiv.org/abs/1405.3949) (Section 1.3 read).*
 
-[FLM15] L. Freidel, R. G. Leigh and D. Minic, *Metastring theory and modular space-time*, JHEP 06 (2015) 006, [doi:10.1007/JHEP06(2015)006](https://doi.org/10.1007/JHEP06%282015%29006), [arXiv:1502.08005](https://arxiv.org/abs/1502.08005) (Section 2.1 read).*
+[FLM15] L. Freidel, R. G. Leigh and D. Minic, *Metastring theory and modular space-time*, JHEP 06 (2015) 006, https://doi.org/10.1007/JHEP06(2015)006, [arXiv:1502.08005](https://arxiv.org/abs/1502.08005) (Section 2.1 read).*
 
-[GJML07] J. Govaerts, P. D. Jarvis, S. O. Morgan and S. G. Low, *World-line quantisation of a reciprocally invariant system*, J. Phys. A 40 (2007) 12095-12112, [doi:10.1088/1751-8113/40/40/006](https://doi.org/10.1088/1751-8113/40/40/006), [arXiv:0706.3736](https://arxiv.org/abs/0706.3736) (full text read).
+[GJML07] J. Govaerts, P. D. Jarvis, S. O. Morgan and S. G. Low, *World-line quantisation of a reciprocally invariant system*, J. Phys. A 40 (2007) 12095-12112, https://doi.org/10.1088/1751-8113/40/40/006, [arXiv:0706.3736](https://arxiv.org/abs/0706.3736) (full text read).
 
-[Gib02] G. W. Gibbons, *The maximum tension principle in general relativity*, Found. Phys. 32 (2002) 1891-1901, [doi:10.1023/A:1022370717626](https://doi.org/10.1023/A:1022370717626) (full text not consulted).*
+[Gib02] G. W. Gibbons, *The maximum tension principle in general relativity*, Found. Phys. 32 (2002) 1891-1901, https://doi.org/10.1023/A:1022370717626 (full text not consulted).*
 
-[Gro90] N. A. Gromov, *Transitions: contractions and analytical continuations of the Cayley-Klein groups*, Internat. J. Theoret. Phys. 29 (1990) 607-620, [doi:10.1007/BF00672035](https://doi.org/10.1007/BF00672035) (full text not consulted).*
+[Gro90] N. A. Gromov, *Transitions: contractions and analytical continuations of the Cayley-Klein groups*, Internat. J. Theoret. Phys. 29 (1990) 607-620, https://doi.org/10.1007/BF00672035 (full text not consulted).*
 
-[HPS98] F. J. Herranz, J. C. Pérez Bueno and M. Santander, *Central extensions of the families of quasi-unitary Lie algebras*, J. Phys. A 31 (1998) 5327-5347, [doi:10.1088/0305-4470/31/23/015](https://doi.org/10.1088/0305-4470/31/23/015), [arXiv:physics/9801008](https://arxiv.org/abs/physics/9801008) (Theorem 3.1 and eq. (3.21) read).*
+[HPS98] F. J. Herranz, J. C. Pérez Bueno and M. Santander, *Central extensions of the families of quasi-unitary Lie algebras*, J. Phys. A 31 (1998) 5327-5347, https://doi.org/10.1088/0305-4470/31/23/015, [arXiv:physics/9801008](https://arxiv.org/abs/physics/9801008) (Theorem 3.1 and eq. (3.21) read).*
 
 [HS99] F. J. Herranz and M. Santander, *The families of orthogonal, unitary and quaternionic unitary Cayley-Klein algebras and their central extensions*, [arXiv:math-ph/9907021](https://arxiv.org/abs/math-ph/9907021) (read in part).*
 
-[How89] R. Howe, *Remarks on classical invariant theory*, Trans. Amer. Math. Soc. 313 (1989) 539-570, [doi:10.1090/S0002-9947-1989-0986027-X](https://doi.org/10.1090/S0002-9947-1989-0986027-X); *Transcending classical invariant theory*, J. Amer. Math. Soc. 2 (1989) 535-552, [doi:10.1090/S0894-0347-1989-0985172-6](https://doi.org/10.1090/S0894-0347-1989-0985172-6) (full text not consulted).*
+[How89] R. Howe, *Remarks on classical invariant theory*, Trans. Amer. Math. Soc. 313 (1989) 539-570, https://doi.org/10.1090/S0002-9947-1989-0986027-X; *Transcending classical invariant theory*, J. Amer. Math. Soc. 2 (1989) 535-552, https://doi.org/10.1090/S0894-0347-1989-0985172-6 (full text not consulted).*
 
-[JM06] P. D. Jarvis and S. O. Morgan, *Born reciprocity and the granularity of space-time*, Found. Phys. Lett. 19 (2006) 501-517, [doi:10.1007/s10702-006-1006-5](https://doi.org/10.1007/s10702-006-1006-5), [arXiv:math-ph/0508041](https://arxiv.org/abs/math-ph/0508041) (full text read).
+[JM06] P. D. Jarvis and S. O. Morgan, *Born reciprocity and the granularity of space-time*, Found. Phys. Lett. 19 (2006) 501-517, https://doi.org/10.1007/s10702-006-1006-5, [arXiv:math-ph/0508041](https://arxiv.org/abs/math-ph/0508041) (full text read).
 
-[JV21] A. Jowsey and M. Visser, *Counterexamples to the maximum force conjecture*, Universe 7 (2021) 403, [doi:10.3390/universe7110403](https://doi.org/10.3390/universe7110403), [arXiv:2102.01831](https://arxiv.org/abs/2102.01831) (abstract only; the reported factor of up to 8 for the surface version is from the abstract and is not used in any statement).*
+[JV21] A. Jowsey and M. Visser, *Counterexamples to the maximum force conjecture*, Universe 7 (2021) 403, https://doi.org/10.3390/universe7110403, [arXiv:2102.01831](https://arxiv.org/abs/2102.01831) (abstract only; the reported factor of up to 8 for the surface version is from the abstract and is not used in any statement).*
 
 [Kis11] V. V. Kisil, *Erlangen Programme at Large 3.2: Ladder operators in hypercomplex mechanics*, Acta Polytechnica 51 (2011), no. 4, 44-53, [arXiv:1103.1120](https://arxiv.org/abs/1103.1120) (Sections 1, 2 and 6 read).*
 
-[Kis13] V. V. Kisil, *Induced representations and hypercomplex numbers*, Adv. Appl. Clifford Algebras 23 (2013) 417-440, [doi:10.1007/s00006-012-0373-1](https://doi.org/10.1007/s00006-012-0373-1), [arXiv:0909.4464](https://arxiv.org/abs/0909.4464) (English text read in full).
+[Kis13] V. V. Kisil, *Induced representations and hypercomplex numbers*, Adv. Appl. Clifford Algebras 23 (2013) 417-440, https://doi.org/10.1007/s00006-012-0373-1, [arXiv:0909.4464](https://arxiv.org/abs/0909.4464) (English text read in full).
 
 [Kit17] A. Kitaev, *Notes on $\widetilde{SL}(2,\mathbb R)$ representations*, [arXiv:1711.08169](https://arxiv.org/abs/1711.08169) (equation (10) and Section 6 read; the derivation of the $D^+\otimes D^-$ decomposition is described by its author as not very rigorous).*
 
@@ -511,41 +519,43 @@ An asterisk marks a source not read in full; statements about it rest on abstrac
 
 [LN70] G. Lindblad and B. Nagel, *Continuous bases for unitary irreducible representations of $SU(1,1)$*, Ann. Inst. H. Poincaré A 13 (1970) 27-56, [numdam AIHPA_1970__13_1_27_0](https://www.numdam.org/item/AIHPA_1970__13_1_27_0/) (Section 4 read).*
 
-[Low97] S. G. Low, *Canonically relativistic quantum mechanics: representations of the unitary semidirect Heisenberg group, $U(1,3)\otimes_sH(1,3)$*, J. Math. Phys. 38 (1997) 2197-2209, [doi:10.1063/1.531968](https://doi.org/10.1063/1.531968), [arXiv:physics/9703008](https://arxiv.org/abs/physics/9703008) (full text read).
+[Low97] S. G. Low, *Canonically relativistic quantum mechanics: representations of the unitary semidirect Heisenberg group, $U(1,3)\otimes_sH(1,3)$*, J. Math. Phys. 38 (1997) 2197-2209, https://doi.org/10.1063/1.531968, [arXiv:physics/9703008](https://arxiv.org/abs/physics/9703008) (full text read).
 
-[Low02] S. G. Low, *Representations of the canonical group, (the semi-direct product of the unitary and Weyl-Heisenberg groups), acting as a dynamical group on noncommuting extended phase space*, J. Phys. A 35 (2002) 5711-5730, [doi:10.1088/0305-4470/35/27/312](https://doi.org/10.1088/0305-4470/35/27/312), [arXiv:math-ph/0101024](https://arxiv.org/abs/math-ph/0101024) (full text read).
+[Low02] S. G. Low, *Representations of the canonical group, (the semi-direct product of the unitary and Weyl-Heisenberg groups), acting as a dynamical group on noncommuting extended phase space*, J. Phys. A 35 (2002) 5711-5730, https://doi.org/10.1088/0305-4470/35/27/312, [arXiv:math-ph/0101024](https://arxiv.org/abs/math-ph/0101024) (full text read).
 
 
 [Low04] S. G. Low, *Canonically relativistic quantum mechanics: Casimir field equations of the quaplectic group*, [arXiv:math-ph/0404077](https://arxiv.org/abs/math-ph/0404077) (Section 1.4.3 read; the rest grepped).*
 
 [Low05] S. G. Low, *Poincaré and Heisenberg quantum dynamical symmetry: Casimir invariant field equations of the quaplectic group*, [arXiv:math-ph/0502018](https://arxiv.org/abs/math-ph/0502018) (first 100k characters read).*
 
-[Low06] S. G. Low, *Reciprocal relativity of noninertial frames and the quaplectic group*, Found. Phys. 36 (2006) 1036-1069, [doi:10.1007/s10701-006-9051-2](https://doi.org/10.1007/s10701-006-9051-2), [arXiv:math-ph/0506031](https://arxiv.org/abs/math-ph/0506031) (full text of arXiv v3 read).
+[Low06] S. G. Low, *Reciprocal relativity of noninertial frames and the quaplectic group*, Found. Phys. 36 (2006) 1036-1069, https://doi.org/10.1007/s10701-006-9051-2, [arXiv:math-ph/0506031](https://arxiv.org/abs/math-ph/0506031) (full text of arXiv v3 read).
 
 [Mar05] S. K. Maran, *Reality conditions for spin foams*, [arXiv:gr-qc/0511014](https://arxiv.org/abs/gr-qc/0511014) (the section on Casimirs of the principal series read).*
 
-[Nee09] K.-H. Neeb, *Semibounded representations and invariant cones in infinite dimensional Lie algebras*, Confluentes Math. 2 (2010) 37-134, [doi:10.1142/S1793744210000132](https://doi.org/10.1142/S1793744210000132), [arXiv:0911.4412](https://arxiv.org/abs/0911.4412) (Proposition 9.13 and its proof read; relied on as stated, not re-derived; the full paper was not read).*
+[Nee09] Karl-Hermann Neeb, *Semibounded representations and invariant cones in infinite dimensional Lie algebras*, Confluentes Math. 2 (2010) 37-134, https://doi.org/10.1142/S1793744210000132, [arXiv:0911.4412](https://arxiv.org/abs/0911.4412) (Proposition 9.13 and its proof read; relied on as stated, not re-derived; the full paper was not read).*
 
-[OS02] R. Ortega and M. Santander, *Trigonometry of "complex Hermitian" type homogeneous symmetric spaces*, J. Phys. A 35 (2002) 7877-7918, [doi:10.1088/0305-4470/35/37/303](https://doi.org/10.1088/0305-4470/35/37/303), [arXiv:math-ph/0112030](https://arxiv.org/abs/math-ph/0112030) (full text not consulted).*
+[OS02] R. Ortega and M. Santander, *Trigonometry of "complex Hermitian" type homogeneous symmetric spaces*, J. Phys. A 35 (2002) 7877-7918, https://doi.org/10.1088/0305-4470/35/37/303, [arXiv:math-ph/0112030](https://arxiv.org/abs/math-ph/0112030) (full text not consulted).*
 
-[Pav09] M. Pavšič, *Beyond the relativistic point particle: a reciprocally invariant system and its generalisation*, Phys. Lett. B 680 (2009) 526-532, [doi:10.1016/j.physletb.2009.09.020](https://doi.org/10.1016/j.physletb.2009.09.020), [arXiv:0907.2773](https://arxiv.org/abs/0907.2773) (Sections 1 and 3 opening read).*
+[Pav09] M. Pavšič, *Beyond the relativistic point particle: a reciprocally invariant system and its generalisation*, Phys. Lett. B 680 (2009) 526-532, https://doi.org/10.1016/j.physletb.2009.09.020, [arXiv:0907.2773](https://arxiv.org/abs/0907.2773) (Sections 1 and 3 opening read).*
 
 
-[Rep78] J. Repka, *Tensor products of unitary representations of $SL_2(\mathbb R)$*, Amer. J. Math. 100 (1978) 747-774, [doi:10.2307/2373909](https://doi.org/10.2307/2373909) (no open copy found; full text not consulted; used only through [Kit17] and [TO14]).*
+[Rep78] J. Repka, *Tensor products of unitary representations of $SL_2(\mathbb R)$*, Amer. J. Math. 100 (1978) 747-774, https://doi.org/10.2307/2373909 (no open copy found; full text not consulted; used only through [Kit17] and [TO14]).*
 
 [RS80] M. Reed and B. Simon, *Methods of Modern Mathematical Physics I: Functional Analysis*, revised and enlarged edition, Academic Press, 1980 (Theorems VIII.10, VIII.21 and VIII.24 read).*
 
-[SBO24] S. Sundaram, C. P. Burgess and D. H. J. O'Dell, *Duality between the quantum inverted harmonic oscillator and inverse square potentials*, New J. Phys. 26 (2024) 053023, [doi:10.1088/1367-2630/ad3a91](https://doi.org/10.1088/1367-2630/ad3a91), [arXiv:2402.13909](https://arxiv.org/abs/2402.13909) (Sections 3.1 and 3.2 read in the arXiv v1 text; journal version: full text not consulted).*
+[SBO24] S. Sundaram, C. P. Burgess and D. H. J. O'Dell, *Duality between the quantum inverted harmonic oscillator and inverse square potentials*, New J. Phys. 26 (2024) 053023, https://doi.org/10.1088/1367-2630/ad3a91, [arXiv:2402.13909](https://arxiv.org/abs/2402.13909) (Sections 3.1 and 3.2 read in the arXiv v1 text; journal version: full text not consulted).*
 
-[Sch21] C. Schiller, *Tests for maximum force and maximum power*, Phys. Rev. D 104 (2021) 124079, [doi:10.1103/PhysRevD.104.124079](https://doi.org/10.1103/PhysRevD.104.124079), [arXiv:2112.15418](https://arxiv.org/abs/2112.15418) (full text not consulted).*
+[Sch21] C. Schiller, *Tests for maximum force and maximum power*, Phys. Rev. D 104 (2021) 124079, https://doi.org/10.1103/PhysRevD.104.124079, [arXiv:2112.15418](https://arxiv.org/abs/2112.15418) (full text not consulted).*
 
-[TO14] G. Tomasini and B. Ørsted, *Unitary representations of the universal cover of $SU(1,1)$ and tensor products*, Kyoto J. Math. 54 (2014) 311-352, [doi:10.1215/21562261-2642413](https://doi.org/10.1215/21562261-2642413), [arXiv:1102.0374](https://arxiv.org/abs/1102.0374) (Theorem 5.17 and Table 1 checked; their weights are twice the Bargmann index).*
+[TO14] G. Tomasini and B. Ørsted, *Unitary representations of the universal cover of $SU(1,1)$ and tensor products*, Kyoto J. Math. 54 (2014) 311-352, https://doi.org/10.1215/21562261-2642413, [arXiv:1102.0374](https://arxiv.org/abs/1102.0374) (Theorem 5.17 and Table 1 checked; their weights are twice the Bargmann index).*
 
 [Tol17] M. Toller, *A theory of gravitation covariant under $Sp(4,\mathbb R)$*, [arXiv:1706.07470](https://arxiv.org/abs/1706.07470) (v2, 2017-09-15) (abstract and pp. 17-19 of Section 4 read; the rest not consulted).*
 
-[Yag79] I. M. Yaglom, *A Simple Non-Euclidean Geometry and Its Physical Basis*, Springer, 1979, [doi:10.1007/978-1-4612-6135-3](https://doi.org/10.1007/978-1-4612-6135-3) (full text not consulted).*
+[Yag79] I. M. Yaglom, *A Simple Non-Euclidean Geometry and Its Physical Basis*, Springer, New York, 1979 (ISBN 978-0-387-90332-3; full text not consulted).*
 
 # Version history {#sec.hist .unnumbered}
+
+**Version 1.3 (20 December 2026).** Tightens the abstract and adds a Concluding remarks section clarifying the placement-note scope, classical debts versus genuinely new results (including the explicit $\kappa<0$ hyperbolic-tier remark on $L^2(\mathbb R^n)$), the unproved $SO^0(1,3)$ irreducibility of the $n=4$ ground spaces, the $\sim 10^{-30}$ physical scale, and the Lean 4 algebraic trust boundary. Updates the Page-1 author ORCID and italicized Version 1.3 / DOI and license line, replaces introductory roadmap telegraphing, adds Pandoc captions for both tables, normalizes DOI links and hyphenated author names in References, and rebuilds the PDF. No theorem, constant or spectral statement changes.
 
 **Version 1.2 (12 December 2026).** Adds the section Machine-checked Lean 4 verification and the directory `lean/`: a Lean 4 check of the algebraic core of Theorem 1 (the centraliser of Born's unit and the three algebra types) over an abstract ring with transpose, with the facts about real numbers as named hypotheses. The abstract's last sentence is updated. No theorem, constant or threshold changes. A Version line with the concept DOI is added after the Keywords, and operator names are typeset uniformly. Statements of theorems, propositions and lemmas are now set apart from their proofs, each followed by a "Proof of ..." paragraph; most visibly, the elliptic and hyperbolic parts of Proposition 5 are argued in its proof, Proposition 6 gains a proof paragraph, and Proposition 7 states its conclusion in one sentence before its proof. No statement changes in content. The Introduction's Results paragraph now mentions the Remark of Section 5 on the hyperbolic tier on all of $L^2(\mathbb R^n)$ and the Lean section.
 
